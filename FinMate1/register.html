@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FinMate • Register</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="auth-wrap">
+    <div class="auth-card">
+      <div class="brand">
+        <div class="brand-badge"></div>
+        <h1>FinMate</h1>
+      </div>
+
+      <div class="auth-title">Registracija</div>
+      <p class="auth-sub">Kreiraj nalog</p>
+
+      <div class="field">
+        <label class="label">Email</label>
+        <input id="email" type="email" placeholder="npr. milos@gmail.com" />
+      </div>
+      <div class="field">
+        <label class="label">Lozinka</label>
+        <input id="password" type="password" placeholder="••••••••" />
+      </div>
+
+      <button class="btn btn-primary" style="width:100%;" onclick="register()">Registruj se</button>
+      <div class="help">Već imaš nalog? <a href="login.html">Uloguj se</a></div>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
